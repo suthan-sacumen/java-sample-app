@@ -1,0 +1,234 @@
+{
+  "manifest_version": "1.1",
+  "generator": {
+    "product": "SacuForge",
+    "version": "1.0.0",
+    "agent": "CodeAgent",
+    "subagent": "JavaCodeSubagent",
+    "subagent_version": "1.0.0",
+    "model": "deepseek/deepseek-v4-pro"
+  },
+  "repository": {
+    "name": "cmovf2kpo001hfe7dpn3hqii8",
+    "language": "java",
+    "framework": "spring-boot",
+    "build_system": "maven",
+    "archetype": "microservice-api",
+    "size": "medium"
+  },
+  "findings": [
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-862-0",
+      "type": "SAST",
+      "severity": "Medium",
+      "file": "src/main/java/com/example/demo/config/SecurityConfig.java",
+      "line": 16,
+      "reachable": true,
+      "cwe": "CWE-862",
+      "name": "Missing Authorization",
+      "fix_hint": "Apply @PreAuthorize or method-level security on all protected resources."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-1",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/controller/AdminController.java",
+      "line": 35,
+      "reachable": false,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-2",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/controller/SearchController.java",
+      "line": 46,
+      "reachable": false,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-798-3",
+      "type": "SAST",
+      "severity": "High",
+      "file": "src/main/java/com/example/demo/controller/SearchController.java",
+      "line": 32,
+      "reachable": false,
+      "cwe": "CWE-798",
+      "name": "Hardcoded Credentials",
+      "fix_hint": "Use environment variables or a secrets manager; never hardcode credentials in source."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-4",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/service/user/UserServiceImpl.java",
+      "line": 27,
+      "reachable": false,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-5",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/service/user/UserProfileServiceImpl.java",
+      "line": 38,
+      "reachable": true,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-6",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/service/product/ProductCategoryServiceImpl.java",
+      "line": 81,
+      "reachable": false,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-611-7",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/service/xml/XmlParserUtil.java",
+      "line": 38,
+      "reachable": false,
+      "cwe": "CWE-611",
+      "name": "XML External Entity (XXE)",
+      "fix_hint": "Disable external entity processing: factory.setFeature(XMLConstants.FEATURE_SECURE_PROCESSING, true)."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-502-8",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/service/deserialize/DeserializeService.java",
+      "line": 30,
+      "reachable": true,
+      "cwe": "CWE-502",
+      "name": "Insecure Deserialization",
+      "fix_hint": "Avoid Java serialization for untrusted data; use JSON/Protobuf with schema validation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-9",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/service/ldap/LdapService.java",
+      "line": 41,
+      "reachable": false,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-532-10",
+      "type": "SAST",
+      "severity": "Medium",
+      "file": "src/main/java/com/example/demo/util/SensitiveLogUtil.java",
+      "line": 28,
+      "reachable": false,
+      "cwe": "CWE-532",
+      "name": "Sensitive Info in Logs",
+      "fix_hint": "Avoid logging credentials, tokens, or PII; mask sensitive fields before logging."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-330-11",
+      "type": "SAST",
+      "severity": "Medium",
+      "file": "src/main/java/com/example/demo/util/TokenGenerator.java",
+      "line": 9,
+      "reachable": false,
+      "cwe": "CWE-330",
+      "name": "Weak Pseudo-Random Number Generator",
+      "fix_hint": "Use SecureRandom for security-sensitive randomness."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-12",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/security/UserDetailsServiceImpl.java",
+      "line": 25,
+      "reachable": false,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-13",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/mapper/order/OrderMapper.java",
+      "line": 22,
+      "reachable": true,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-14",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/mapper/notification/NotificationMapper.java",
+      "line": 28,
+      "reachable": true,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-89-15",
+      "type": "SAST",
+      "severity": "Critical",
+      "file": "src/main/java/com/example/demo/mapper/analytics/EventLogMapper.java",
+      "line": 22,
+      "reachable": false,
+      "cwe": "CWE-89",
+      "name": "SQL Injection",
+      "fix_hint": "Use parameterized queries or prepared statements instead of string concatenation."
+    },
+    {
+      "id": "cmovf2kpo001hfe7dpn3hqii8-CWE-798-16",
+      "type": "SAST",
+      "severity": "High",
+      "file": "src/test/java/com/example/demo/service/LdapServiceTest.java",
+      "line": 43,
+      "reachable": false,
+      "cwe": "CWE-798",
+      "name": "Hardcoded Credentials",
+      "fix_hint": "Use environment variables or a secrets manager; never hardcode credentials in source."
+    }
+  ],
+  "summary": {
+    "SAST": 17,
+    "SCA-CVE": 0,
+    "SCA-LICENSE": 0,
+    "SECRET": 0,
+    "IAC": 0,
+    "API": 0,
+    "total": 17
+  },
+  "dastFiles": [
+    {
+      "path": "Dockerfile.dast",
+      "content": "# DAST Harness Dockerfile\n# Secure, runnable container for app.jar\n\nFROM openjdk:17-jdk-slim\n\n# Create non-root user\nRUN groupadd -r appuser && useradd -r -g appuser appuser\n\n# Set working directory\nWORKDIR /app\n\n# Copy application JAR\nCOPY target/*.jar app.jar\n\n# Change ownership to non-root user\nRUN chown -R appuser:appuser /app\n\n# Switch to non-root user\nUSER appuser\n\n# Expose application port\nEXPOSE 8080\n\n# Health check\nHEALTHCHECK --interval=30s --timeout=3s --start-period=60s --retries=3 \\\n  CMD curl -f http://localhost:8080/actuator/health || exit 1\n\n# Run application\nENTRYPOINT [\"java\", \"-jar\", \"app.jar\"]\n",
+      "language": "java"
+    },
+    {
+      "path": "docker-compose.dast.yml",
+      "content": "version: '3.8'\n\nservices:\n  sacuforge-app:\n    build:\n      context: .\n      dockerfile: Dockerfile\n    image: sacuforge-app:latest\n    container_name: sacuforge-app\n    ports:\n      - \"8080:8080\"\n    depends_on:\n      - postgres\n    environment:\n      - DATABASE_URL=jdbc:postgresql://postgres:5432/sacuforge\n      - DATABASE_USER=appuser\n      - DATABASE_PASSWORD=changeme123\n\n      - JAVA_OPTS=-Xmx512m -Xms256m\n      - SPRING_PROFILES_ACTIVE=docker\n    networks:\n      - sacuforge-network\n    restart: unless-stopped\n\n  postgres:\n    image: postgres:15-alpine\n    container_name: sacuforge-app-postgres\n    environment:\n      - POSTGRES_DB=sacuforge\n      - POSTGRES_USER=appuser\n      - POSTGRES_PASSWORD=changeme123\n    ports:\n      - \"5432:5432\"\n    volumes:\n      - postgres_data:/var/lib/postgres/data\n    networks:\n      - sacuforge-network\n    restart: unless-stopped\n    healthcheck:\n      test: [\"CMD\", \"pg_isready\", \"-U appuser\"]\n      interval: 10s\n      timeout: 5s\n      retries: 5\n\n\nnetworks:\n  sacuforge-network:\n    driver: bridge\n\nvolumes:\n  postgres_data:\n    driver: local\n",
+      "language": "java"
+    },
+    {
+      "path": "openapi.json",
+      "content": "{\n  \"openapi\": \"3.0.3\",\n  \"info\": {\n    \"title\": \"sacuforge-app\",\n    \"description\": \"Generated API for DAST testing\",\n    \"version\": \"1.0.0\"\n  },\n  \"servers\": [\n    {\n      \"url\": \"http://localhost:8080/api\",\n      \"description\": \"Local development server\"\n    }\n  ],\n  \"paths\": {\n    \"/api/users\": {\n      \"get\": {\n        \"summary\": \"List all users\",\n        \"tags\": [\n          \"Users\"\n        ],\n        \"responses\": {\n          \"200\": {\n            \"description\": \"List of users\"\n          },\n          \"401\": {\n            \"description\": \"Unauthorized\"\n          }\n        },\n        \"parameters\": [\n          {\n            \"name\": \"page\",\n            \"in\": \"query\",\n            \"required\": false,\n            \"schema\": {\n              \"type\": \"integer\"\n            }\n          },\n          {\n            \"name\": \"limit\",\n            \"in\": \"query\",\n            \"required\": false,\n            \"schema\": {\n              \"type\": \"integer\"\n            }\n          }\n        ],\n        \"security\": [\n          {\n            \"bearerAuth\": []\n          }\n        ]\n      },\n      \"post\": {\n        \"summary\": \"Create new user\",\n        \"tags\": [\n          \"Users\"\n        ],\n        \"responses\": {\n          \"201\": {\n            \"description\": \"User created\"\n          },\n          \"400\": {\n            \"description\": \"Invalid input\"\n          },\n          \"401\": {\n            \"description\": \"Unauthorized\"\n          }\n        },\n        \"requestBody\": {\n          \"content\": {\n            \"application/json\": {\n              \"schema\": {\n                \"type\": \"object\",\n                \"properties\": {\n                  \"username\": {\n                    \"type\": \"string\"\n                  },\n                  \"email\": {\n                    \"type\": \"string\"\n                  },\n                  \"password\": {\n                    \"type\": \"string\"\n                  }\n                }\n              }\n            }\n          }\n        },\n        \"security\": [\n          {\n            \"bearerAuth\": []\n          }\n        ]\n      }\n    },\n    \"/api/users/{id}\": {\n      \"get\": {\n        \"summary\": \"Get user by ID\",\n        \"tags\": [\n          \"Users\"\n        ],\n        \"responses\": {\n          \"200\": {\n            \"description\": \"User details\"\n          },\n          \"401\": {\n            \"description\": \"Unauthorized\"\n          },\n          \"404\": {\n            \"description\": \"User not found\"\n          }\n        },\n        \"parameters\": [\n          {\n            \"name\": \"id\",\n            \"in\": \"path\",\n            \"required\": true,\n            \"schema\": {\n              \"type\": \"integer\"\n            }\n          }\n        ],\n        \"security\": [\n          {\n            \"bearerAuth\": []\n          }\n        ]\n      }\n    },\n    \"/api/login\": {\n      \"post\": {\n        \"summary\": \"Authenticate user\",\n        \"tags\": [\n          \"Auth\"\n        ],\n        \"responses\": {\n          \"200\": {\n            \"description\": \"Authentication successful\"\n          },\n          \"401\": {\n            \"description\": \"Invalid credentials\"\n          }\n        },\n        \"requestBody\": {\n          \"content\": {\n            \"application/json\": {\n              \"schema\": {\n                \"type\": \"object\",\n                \"properties\": {\n                  \"username\": {\n                    \"type\": \"string\"\n                  },\n                  \"password\": {\n                    \"type\": \"string\"\n                  }\n                }\n              }\n            }\n          }\n        }\n      }\n    },\n    \"/api/health\": {\n      \"get\": {\n        \"summary\": \"Health check endpoint\",\n        \"tags\": [\n          \"System\"\n        ],\n        \"responses\": {\n          \"200\": {\n            \"description\": \"Service is healthy\"\n          }\n        }\n      }\n    }\n  },\n  \"components\": {\n    \"securitySchemes\": {\n      \"bearerAuth\": {\n        \"type\": \"http\",\n        \"scheme\": \"bearer\",\n        \"bearerFormat\": \"JWT\"\n      },\n      \"apiKeyAuth\": {\n        \"type\": \"apiKey\",\n        \"in\": \"header\",\n        \"name\": \"X-API-Key\"\n      }\n    },\n    \"schemas\": {\n      \"Error\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"error\": {\n            \"type\": \"object\",\n            \"properties\": {\n              \"code\": {\n                \"type\": \"string\"\n              },\n              \"message\": {\n                \"type\": \"string\"\n              }\n            }\n          }\n        }\n      },\n      \"User\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"id\": {\n            \"type\": \"integer\",\n            \"format\": \"int64\"\n          },\n          \"username\": {\n            \"type\": \"string\"\n          },\n          \"email\": {\n            \"type\": \"string\",\n            \"format\": \"email\"\n          },\n          \"role\": {\n            \"type\": \"string\",\n            \"enum\": [\n              \"admin\",\n              \"user\"\n            ]\n          }\n        }\n      }\n    }\n  }\n}",
+      "language": "java"
+    }
+  ]
+}
